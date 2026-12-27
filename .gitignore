@@ -1,0 +1,23 @@
+# Datasets (never commit)
+data/
+*.csv
+*.parquet
+*.zip
+
+# Python / Jupyter
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+
+# Secrets
+.env
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# MLflow local store
+mlflow.db
+mlruns/
+mlartifacts/
